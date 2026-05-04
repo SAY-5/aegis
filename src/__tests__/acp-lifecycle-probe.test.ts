@@ -439,8 +439,8 @@ describe('acp lifecycle probe', () => {
       })
     ).rejects.toThrow(`Provider env ${anthDefaultModelKey} must be a non-empty string`);
 
-  });
-it('surfaces ACP approval requests as structured data and sends an explicit allow response', async () => {
+    });
+  it('surfaces ACP approval requests as structured data and sends an explicit allow response', async () => {
     const result = await runAcpLifecycleProbe({
       ...nodeFixtureOptions(),
       prompt: 'request-permission',
