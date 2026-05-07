@@ -19,7 +19,9 @@ The MCP server exposes **24 tools**, **3 prompts**, and **4 resources** via stdi
 | Orchestration | `batch_create_sessions`, `list_pipelines`, `create_pipeline`, `get_swarm` |
 | State bridge | `state_set`, `state_get`, `state_delete` |
 
-**Resources:** `aegis://sessions`, `aegis://sessions/{id}/transcript`, `aegis://sessions/{id}/pane`, `aegis://health`
+**Resources:** `aegis://sessions`, `aegis://sessions/{id}/transcript`, `aegis://sessions/{id}/pane` ⚠️, `aegis://health`
+
+> ⚠️ `aegis://sessions/{id}/pane` returns an error in ACP mode. Use `aegis://sessions/{id}/transcript` instead.
 
 ### 1.2 Tool Input Validation — INCOMPLETE
 

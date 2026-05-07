@@ -607,3 +607,12 @@ Get terminal output and debug information from a session. For debugging only, no
 | Orchestration | `batch_create_sessions`, `list_pipelines`, `create_pipeline`, `get_swarm` |
 | State | `state_set`, `state_get`, `state_delete` |
 | ACP-Native | `acp_send_prompt`, `acp_respond_approval`, `acp_pause_session`, `acp_resume_session`, `acp_cancel_session`, `acp_claim_driver`, `acp_release_driver`, `acp_transfer_driver`, `acp_get_events`, `acp_get_chat`, `acp_get_timeline`, `acp_get_terminal_debug` |
+
+## Resources
+
+| Resource | Description | Notes |
+|---|---|---|
+| `aegis://sessions` | List of live sessions | |
+| `aegis://sessions/{id}/transcript` | Session transcript | |
+| `aegis://sessions/{id}/pane` | Terminal pane content | ⚠️ Returns error in ACP mode |
+| `aegis://health` | Server health status | |
