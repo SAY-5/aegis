@@ -1,0 +1,6 @@
+# GitGuardian ignore file — test fixtures and generated artifacts
+src/__tests__/**
+**/*.test.ts
+**/*.test.js
+**/*.spec.ts
+**/*.spec.js
